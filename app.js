@@ -576,6 +576,18 @@ const PARTS = {
         name: '하트마카롱',
         price: 1000
     },
+
+    star_macaroon: {
+        file: 'star_macaroon.glb',
+        name: '별마카롱',
+        price: 1000
+    },
+
+    clover_macaroon: {
+        file: 'clover_macaroon.glb',
+        name: '클로버마카롱',
+        price: 1000
+    },
    
     choco_stick: {
         file: 'choco_stick.glb',
@@ -885,8 +897,40 @@ const COLORABLE_PARTS = {
         ],
         colors: [
             { name: '초코', value: '#755833' },
-            { name: '핑크', value: '#ba91bd' },            
+            { name: '보라', value: '#ba91bd' },            
             { name: '블루', value: '#8FBCCA' },
+           
+        ]
+    },
+
+
+    star_macaroon: {
+        defaultColor: '#FFC94C',
+        mode: 'selected',
+        targetObjects: [
+            'star_macaroon_body'
+        ],
+        colors: [
+            { name: '초코', value: '#755833' },
+            { name: '보라', value: '#ba91bd' },            
+            { name: '블루', value: '#8FBCCA' },
+            { name: '핑크', value: '#EEA7B7' },
+           
+        ]
+    },
+
+
+    clover_macaroon: {
+        defaultColor: '#619163',
+        mode: 'selected',
+        targetObjects: [
+            'clover_macaroon_body'
+        ],
+        colors: [
+            { name: '초코', value: '#755833' },
+            { name: '보라', value: '#ba91bd' },            
+            { name: '블루', value: '#8FBCCA' },
+            { name: '핑크', value: '#EEA7B7' },
            
         ]
     },
